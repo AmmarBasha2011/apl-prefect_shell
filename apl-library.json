@@ -1,20 +1,20 @@
 {
-  "name": "prefect_shell",
-  "package": "prefect-shell",
-  "version": "1.0.0",
-  "title": "مكتبة prefect_shell — مكتبة prefect_shell للغة APL للغة APL",
-  "description": "مكتبة prefect_shell للغة APL. كلمات عربية للغة APL تلف حزمة prefect_shell.",
-  "entry": "prefect_shell_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "prefect-shell"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "prefect_shell"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-prefect_shell"
+ "name": "prefect_shell",
+ "package": "prefect-shell",
+ "version": "1.0.0",
+ "title": "مكتبة prefect_shell للغة APL",
+ "description": "مكتبة prefect_shell للغة APL. كلمات عربية للغة APL تلف حزمة prefect_shell.",
+ "entry": "prefect_shell_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "prefect-shell"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "prefect_shell"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-prefect_shell"
 }
